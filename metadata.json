@@ -1,0 +1,8 @@
+{
+  "name": "Remix Apex Horizon",
+  "description": "Mobile-first 3D circuit racing game with drift physics, nitro boost, and AI rivals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
